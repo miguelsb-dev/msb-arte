@@ -1,29 +1,27 @@
-# 🎨 MSB-Arte - Portfolio de Ilustración
+# MSB-Arte
 
-MSB-Arte es un portfolio web personal enfocado en la organización y visualización de trabajos artísticos. Desarrollado con un enfoque minimalista y funcional, prioriza el rendimiento y la experiencia de usuario al explorar la galería de imágenes.
+Portfolio web personal para organizar y visualizar trabajos artísticos. Enfoque minimalista: rendimiento y una galería cómoda de explorar.
 
-Puedes visitar el proyecto en vivo aquí: **[MSB-Arte - Galería Web](https://msb-arte.infinityfreeapp.com/)**
+**Demo:** [msb-arte.infinityfreeapp.com](https://msb-arte.infinityfreeapp.com/)
 
-## ✨ Funcionalidades Principales
+## Funcionalidades
 
-* **Galería Dinámica:** Gestión eficiente de la carga de imágenes para mantener la fluidez y velocidad de la interfaz, incluso en galerías extensas.
-* **Visor Inmersivo (Lightbox):** Sistema integrado de visualización a pantalla completa para explorar cada ilustración en detalle sin necesidad de abrir nuevas pestañas.
-* **Temas Visuales (Dark/Light Mode):** Selector de tema que modifica la paleta de colores de toda la aplicación de forma dinámica, adaptándose a las preferencias de visualización del usuario.
-* **Diseño Responsivo:** Interfaz completamente elástica y adaptativa construida desde cero, garantizando una visualización perfecta en móviles, tablets y monitores de escritorio.
+- **Galería dinámica:** carga de imágenes pensada para mantener fluidez.
+- **Lightbox:** visor a pantalla completa sin abrir nuevas pestañas.
+- **Tema claro / oscuro:** cambia la paleta de toda la interfaz.
+- **Diseño responsivo:** móvil, tablet y escritorio.
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías
 
-* **Frontend:** HTML5, JavaScript (Vanilla).
-* **Estilos:** CSS3 nativo (implementación de CSS Grid, Flexbox y Variables CSS dinámicas).
-* **Hosting:** Desplegado mediante servidor web estático en InfinityFree.
+- **Frontend:** HTML5, JavaScript (Vanilla)
+- **Estilos:** CSS3 (Grid, Flexbox, variables CSS)
+- **Hosting:** InfinityFree (estático)
 
-## 🚀 Instalación y Uso (Desarrollo)
+## Uso
 
-Al ser un sitio web estático puro, no requiere instalaciones complejas, empaquetadores ni bases de datos locales.
-
-1. Clona este repositorio en tu equipo local.
-2. Abre el archivo `index.html` en cualquier navegador web moderno.
+1. Clona el repositorio.
+2. Abre `index.html` en un navegador moderno.
 
 ---
 
-**Miguel Soto Blanco** *Desarrollador Web*
+**Miguel Soto Blanco**
